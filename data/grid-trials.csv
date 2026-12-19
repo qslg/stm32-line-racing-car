@@ -1,0 +1,17 @@
+trace_id,ticket,push_mm,seconds,stop,step,frames,segments,early_candidates
+1,468,120,6.94,no_line,G1_S03,351,3,2
+2,468,120,6.67,no_line,G1_S03,337,3,2
+14,468,115,1.66,grid_entry_not_found,GRID_APPROACH,0,0,0
+3,468,115,6.55,no_line,G1_S03,331,3,2
+4,468,110,4.01,step_timeout,G1_S01,203,1,1
+5,468,110,6.65,no_line,G1_S03,335,3,2
+6,349,120,13.81,no_line,G4_S06,600,6,5
+15,349,120,0.13,grid_entry_not_found,GRID_APPROACH,0,0,0
+7,349,120,17.09,no_line,G4_S08,600,6,5
+8,248,120,10.34,no_line,G2_S04,522,4,3
+9,468,120,6.7,no_line,G1_S03,339,3,2
+16,468,120,1.68,grid_entry_not_found,GRID_APPROACH,0,0,0
+10,468,120,6.34,no_line,G1_S03,321,3,2
+11,248,120,10.43,no_line,G2_S04,525,4,3
+12,138,120,18.22,no_line,G3_S08,600,6,5
+13,349,120,17.1,no_line,G4_S08,600,6,5

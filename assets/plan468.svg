@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="440" viewBox="0 0 1180 440" role="img" aria-labelledby="t d">
+<title id="t">468 的三次闭环</title><desc id="d">左图沿入口到第四格，中间经连接边绕第八格，右图绕第六格后离开。金色为重复通过的连接边及进出口，绿色为本次绕行。</desc>
+<rect width="1180" height="440" rx="22" fill="#102238"/>
+<g font-family="Segoe UI,Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="200" y="44" font-size="23" font-weight="600" fill="#f0f6ff">01   绕 4 号格</text>
+<path d="M56 210L200 354" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M56 210L200 66" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M104 162L248 306" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M104 258L248 114" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M152 114L296 258" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M152 306L296 162" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M200 66L344 210" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M200 354L344 210" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<text x="104.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">1</text>
+<text x="152.0" y="169.0" font-size="21" font-weight="600" fill="#bacce0">2</text>
+<text x="200.0" y="121.0" font-size="21" font-weight="600" fill="#bacce0">3</text>
+<text x="152.0" y="265.0" font-size="21" font-weight="600" fill="#59e6c1">4</text>
+<text x="200.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">5</text>
+<text x="248.0" y="169.0" font-size="21" font-weight="600" fill="#bacce0">6</text>
+<text x="200.0" y="313.0" font-size="21" font-weight="600" fill="#bacce0">7</text>
+<text x="248.0" y="265.0" font-size="21" font-weight="600" fill="#bacce0">8</text>
+<text x="296.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">9</text>
+<path d="M56 210L104 258" fill="none" stroke="#ffca72" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(80.0 234.0) rotate(45)" fill="#ffca72" stroke="#102238" stroke-width="1.6"/>
+<path d="M104 258L152 306" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(128.0 282.0) rotate(45)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M152 306L200 258" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(176.0 282.0) rotate(-45)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M200 258L152 210" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(176.0 234.0) rotate(-135)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M152 210L104 258" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(128.0 234.0) rotate(135)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<circle cx="104" cy="258" r="7" fill="#102238" stroke="#f0f6ff" stroke-width="3"/>
+<text x="200" y="395" font-size="18" font-weight="600" fill="#f0f6ff">1 + 4 = 5 边</text>
+<text x="590" y="44" font-size="23" font-weight="600" fill="#f0f6ff">02   绕 8 号格</text>
+<path d="M446 210L590 354" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M446 210L590 66" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M494 162L638 306" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M494 258L638 114" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M542 114L686 258" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M542 306L686 162" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M590 66L734 210" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M590 354L734 210" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<text x="494.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">1</text>
+<text x="542.0" y="169.0" font-size="21" font-weight="600" fill="#bacce0">2</text>
+<text x="590.0" y="121.0" font-size="21" font-weight="600" fill="#bacce0">3</text>
+<text x="542.0" y="265.0" font-size="21" font-weight="600" fill="#bacce0">4</text>
+<text x="590.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">5</text>
+<text x="638.0" y="169.0" font-size="21" font-weight="600" fill="#bacce0">6</text>
+<text x="590.0" y="313.0" font-size="21" font-weight="600" fill="#bacce0">7</text>
+<text x="638.0" y="265.0" font-size="21" font-weight="600" fill="#59e6c1">8</text>
+<text x="686.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">9</text>
+<path d="M494 258L542 306" fill="none" stroke="#ffca72" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(518.0 282.0) rotate(45)" fill="#ffca72" stroke="#102238" stroke-width="1.6"/>
+<path d="M542 306L590 258" fill="none" stroke="#ffca72" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(566.0 282.0) rotate(-45)" fill="#ffca72" stroke="#102238" stroke-width="1.6"/>
+<path d="M590 258L638 210" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(614.0 234.0) rotate(-45)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M638 210L686 258" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(662.0 234.0) rotate(45)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M686 258L638 306" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(662.0 282.0) rotate(135)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M638 306L590 258" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(614.0 282.0) rotate(-135)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<circle cx="590" cy="258" r="7" fill="#102238" stroke="#f0f6ff" stroke-width="3"/>
+<text x="590" y="395" font-size="18" font-weight="600" fill="#f0f6ff">2 + 4 = 6 边</text>
+<text x="980" y="44" font-size="23" font-weight="600" fill="#f0f6ff">03   绕 6 号格</text>
+<path d="M836 210L980 354" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M836 210L980 66" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M884 162L1028 306" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M884 258L1028 114" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M932 114L1076 258" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M932 306L1076 162" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M980 66L1124 210" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<path d="M980 354L1124 210" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
+<text x="884.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">1</text>
+<text x="932.0" y="169.0" font-size="21" font-weight="600" fill="#bacce0">2</text>
+<text x="980.0" y="121.0" font-size="21" font-weight="600" fill="#bacce0">3</text>
+<text x="932.0" y="265.0" font-size="21" font-weight="600" fill="#bacce0">4</text>
+<text x="980.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">5</text>
+<text x="1028.0" y="169.0" font-size="21" font-weight="600" fill="#59e6c1">6</text>
+<text x="980.0" y="313.0" font-size="21" font-weight="600" fill="#bacce0">7</text>
+<text x="1028.0" y="265.0" font-size="21" font-weight="600" fill="#bacce0">8</text>
+<text x="1076.0" y="217.0" font-size="21" font-weight="600" fill="#bacce0">9</text>
+<path d="M980 258L1028 210" fill="none" stroke="#ffca72" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1004.0 234.0) rotate(-45)" fill="#ffca72" stroke="#102238" stroke-width="1.6"/>
+<path d="M1028 210L1076 162" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1052.0 186.0) rotate(-45)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M1076 162L1028 114" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1052.0 138.0) rotate(-135)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M1028 114L980 162" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1004.0 138.0) rotate(135)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M980 162L1028 210" fill="none" stroke="#59e6c1" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1004.0 186.0) rotate(45)" fill="#59e6c1" stroke="#102238" stroke-width="1.6"/>
+<path d="M1028 210L1076 258" fill="none" stroke="#ffca72" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1052.0 234.0) rotate(45)" fill="#ffca72" stroke="#102238" stroke-width="1.6"/>
+<path d="M1076 258L1124 210" fill="none" stroke="#ffca72" stroke-width="6" stroke-linecap="round"/>
+<path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1100.0 234.0) rotate(-45)" fill="#ffca72" stroke="#102238" stroke-width="1.6"/>
+<circle cx="1028" cy="210" r="7" fill="#102238" stroke="#f0f6ff" stroke-width="3"/>
+<text x="980" y="395" font-size="18" font-weight="600" fill="#f0f6ff">1 + 4 + 2 = 7 边</text>
+</g></svg>

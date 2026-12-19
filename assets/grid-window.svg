@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 438" width="1120" height="438" role="img" aria-labelledby="title desc">
+<title id="title">探头什么时候第一次看见路口</title><desc id="desc">39 段含候选特征的记录，第一处都出现在原先的 260 毫米门槛之前。每个圆点代表一段，重合的数值沿纵向分开。</desc>
+<rect width="1120" height="438" rx="22" fill="#102238"/>
+<g font-family="Segoe UI, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="40" y="53" text-anchor="start" font-size="27" font-weight="700" fill="#f0f6ff">探头第一次看见路口时，车走了多远？</text>
+<text x="1075" y="51" text-anchor="end" font-size="18" font-weight="500" fill="#b9cbe0">39 段有记录的候选特征</text>
+<path d="M441.0 113V350" fill="none" stroke="#59e6c1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,6"/>
+<text x="441.0" y="99" text-anchor="middle" font-size="18" font-weight="500" fill="#59e6c1">现门槛 90</text>
+<path d="M900.0 113V350" fill="none" stroke="#ffca72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,6"/>
+<text x="900.0" y="99" text-anchor="middle" font-size="18" font-weight="500" fill="#ffca72">旧门槛 260</text>
+<text x="40" y="159" text-anchor="start" font-size="20" font-weight="650" fill="#f0f6ff">入格后</text>
+<text x="40" y="180" text-anchor="start" font-size="15" font-weight="500" fill="#b9cbe0">10 段</text>
+<path d="M198 155H1008" fill="none" stroke="#2b455e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="670.5" cy="155" r="4.5" fill="#59e6c1"/>
+<circle cx="708.3" cy="155" r="4.5" fill="#59e6c1"/>
+<circle cx="721.8000000000001" cy="155" r="4.5" fill="#59e6c1"/>
+<circle cx="724.5" cy="145" r="4.5" fill="#59e6c1"/>
+<circle cx="727.2" cy="165" r="4.5" fill="#59e6c1"/>
+<circle cx="729.9000000000001" cy="135" r="4.5" fill="#59e6c1"/>
+<circle cx="732.6" cy="155" r="4.5" fill="#59e6c1"/>
+<circle cx="735.3000000000001" cy="145" r="4.5" fill="#59e6c1"/>
+<circle cx="738.0" cy="165" r="4.5" fill="#59e6c1"/>
+<circle cx="762.3000000000001" cy="155" r="4.5" fill="#59e6c1"/>
+<text x="965" y="161" text-anchor="middle" font-size="18" font-weight="500" fill="#f0f6ff">175–209</text>
+<text x="40" y="232" text-anchor="start" font-size="20" font-weight="650" fill="#f0f6ff">直角转弯后</text>
+<text x="40" y="253" text-anchor="start" font-size="15" font-weight="500" fill="#b9cbe0">17 段</text>
+<path d="M198 228H1008" fill="none" stroke="#2b455e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="516.6" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="522.0" cy="218" r="4.5" fill="#59e6c1"/>
+<circle cx="530.1" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="530.1" cy="238" r="4.5" fill="#59e6c1"/>
+<circle cx="546.3" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="551.7" cy="218" r="4.5" fill="#59e6c1"/>
+<circle cx="565.2" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="578.7" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="592.2" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="594.9000000000001" cy="218" r="4.5" fill="#59e6c1"/>
+<circle cx="608.4000000000001" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="613.8" cy="218" r="4.5" fill="#59e6c1"/>
+<circle cx="616.5" cy="238" r="4.5" fill="#59e6c1"/>
+<circle cx="616.5" cy="208" r="4.5" fill="#59e6c1"/>
+<circle cx="619.2" cy="228" r="4.5" fill="#59e6c1"/>
+<circle cx="619.2" cy="248" r="4.5" fill="#59e6c1"/>
+<circle cx="627.3" cy="218" r="4.5" fill="#59e6c1"/>
+<text x="965" y="234" text-anchor="middle" font-size="18" font-weight="500" fill="#f0f6ff">118–159</text>
+<text x="40" y="305" text-anchor="start" font-size="20" font-weight="650" fill="#f0f6ff">直穿后</text>
+<text x="40" y="326" text-anchor="start" font-size="15" font-weight="500" fill="#b9cbe0">12 段</text>
+<path d="M198 301H1008" fill="none" stroke="#2b455e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="711.0" cy="301" r="4.5" fill="#59e6c1"/>
+<circle cx="719.1" cy="291" r="4.5" fill="#59e6c1"/>
+<circle cx="721.8000000000001" cy="301" r="4.5" fill="#59e6c1"/>
+<circle cx="724.5" cy="311" r="4.5" fill="#59e6c1"/>
+<circle cx="727.2" cy="281" r="4.5" fill="#59e6c1"/>
+<circle cx="729.9000000000001" cy="291" r="4.5" fill="#59e6c1"/>
+<circle cx="735.3000000000001" cy="301" r="4.5" fill="#59e6c1"/>
+<circle cx="735.3000000000001" cy="311" r="4.5" fill="#59e6c1"/>
+<circle cx="748.8000000000001" cy="301" r="4.5" fill="#59e6c1"/>
+<circle cx="751.5" cy="291" r="4.5" fill="#59e6c1"/>
+<circle cx="754.2" cy="311" r="4.5" fill="#59e6c1"/>
+<circle cx="756.9000000000001" cy="281" r="4.5" fill="#59e6c1"/>
+<text x="965" y="307" text-anchor="middle" font-size="18" font-weight="500" fill="#f0f6ff">190–207</text>
+<path d="M198 350H1008" fill="none" stroke="#6d87a3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="198.0" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">0</text>
+<text x="333.0" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">50</text>
+<text x="468.0" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">100</text>
+<text x="603.0" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">150</text>
+<text x="738.0" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">200</text>
+<text x="873.0" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">250</text>
+<text x="1008.0" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">300</text>
+<text x="1060" y="375" text-anchor="middle" font-size="16" font-weight="500" fill="#b9cbe0">mm</text>
+<text x="41" y="411" text-anchor="start" font-size="17" font-weight="500" fill="#b9cbe0">每点代表一段。另有 12 段未记录到候选特征，未画入图中。</text>
+</g></svg>
