@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="440" viewBox="0 0 1180 440" role="img" aria-labelledby="t d">
-<title id="t">468 的三次闭环</title><desc id="d">左图沿入口到第四格，中间经连接边绕第八格，右图绕第六格后离开。金色为重复通过的连接边及进出口，绿色为本次绕行。</desc>
-<rect width="1180" height="440" rx="22" fill="#102238"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="552" viewBox="0 0 1180 552" role="img" aria-labelledby="t d">
+<title id="t">468 的三次闭环</title><desc id="d">左图沿入口到第四格，中间经连接边绕第八格，右图绕第六格后离开。金色为连接和进出路线，绿色为本次绕行，白圈为绕格起终点。三段共 18 边。</desc>
+<rect width="1180" height="552" rx="22" fill="#102238"/>
 <g font-family="Segoe UI,Noto Sans CJK SC,Microsoft YaHei,sans-serif" text-anchor="middle">
+<text x="40" y="40" text-anchor="start" font-size="23" font-weight="600" fill="#f0f6ff">抽签 468　沿箭头绕完三个格</text>
+<text x="1135" y="40" text-anchor="end" font-size="24" font-weight="700" fill="#59e6c1">5 + 6 + 7 = 18 边</text>
+<path d="M38 62H1142" stroke="#38536b" stroke-width="2"/>
+<g transform="translate(0 66)">
 <text x="200" y="44" font-size="23" font-weight="600" fill="#f0f6ff">01   绕 4 号格</text>
 <path d="M56 210L200 354" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
 <path d="M56 210L200 66" fill="none" stroke="#66839f" stroke-width="3" stroke-linecap="round"/>
@@ -98,4 +102,14 @@
 <path d="M-9 -10L11 0 -9 10 -5 0Z" transform="translate(1100.0 234.0) rotate(-45)" fill="#ffca72" stroke="#102238" stroke-width="1.6"/>
 <circle cx="1028" cy="210" r="7" fill="#102238" stroke="#f0f6ff" stroke-width="3"/>
 <text x="980" y="395" font-size="18" font-weight="600" fill="#f0f6ff">1 + 4 + 2 = 7 边</text>
+</g>
+<path d="M38 486H1142" stroke="#38536b" stroke-width="2"/>
+<g font-size="20" fill="#f0f6ff" text-anchor="start">
+<path d="M118 519H158" stroke="#ffca72" stroke-linecap="round" stroke-width="6"/>
+<text x="176" y="526">连接和进出路线</text>
+<path d="M485 519H525" stroke="#59e6c1" stroke-linecap="round" stroke-width="6"/>
+<text x="543" y="526">绕格路线</text>
+<circle cx="818" cy="519" r="8" fill="#102238" stroke="#f0f6ff" stroke-width="3"/>
+<text x="844" y="526">绕格起点和终点</text>
+</g>
 </g></svg>
