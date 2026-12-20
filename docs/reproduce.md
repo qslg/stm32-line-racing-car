@@ -1,6 +1,6 @@
 # 没有小车，三分钟先跑一个实验
 
-[首页](../README.md) · [赛道与规划](course.md) · [控制与接线](control.md) · [试车复盘](debugging.md) · [电脑实验](reproduce.md) · [编译与上车](build-and-flash.md)
+[首页](../README.md) · [新手入门](quickstart.md) · [赛道与规划](course.md) · [控制与接线](control.md) · [试车复盘](debugging.md) · [电脑实验](reproduce.md) · [编译与上车](build-and-flash.md)
 
 先猜一道题。要是抽到 3、4、9 这三个格子，按号码从小到大走，会不会绕远？
 

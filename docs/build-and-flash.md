@@ -1,6 +1,6 @@
 # 第一次把程序烧进车里
 
-[首页](../README.md) · [赛道与规划](course.md) · [控制与接线](control.md) · [试车复盘](debugging.md) · [电脑实验](reproduce.md) · [编译与上车](build-and-flash.md)
+[首页](../README.md) · [新手入门](quickstart.md) · [赛道与规划](course.md) · [控制与接线](control.md) · [试车复盘](debugging.md) · [电脑实验](reproduce.md) · [编译与上车](build-and-flash.md)
 
 第一次上车，先给自己定个很小的目标。把车稳稳架起来，往前拨一下轮子，看左右编码器的数字是不是都在增加。再拿一段白线从探头底下扫过去，看屏幕上的亮点能不能跟着走。把这两件事弄清楚，后面调车能省很多时间。
 
@@ -28,7 +28,7 @@ python -X utf8 CODE8_FINAL/tests/check_speed_hex.py
 3. 选择 Flash → Download，等下载、校验都成功。断电后拔下下载器。车轮仍悬空，重新上电，从蓝牙调试模式开始。
 4. 看启动回显，用 `!q` 核对车道、题号、当前提速档和已保存的档位。要确认首弯用的是哪组距离，编译前看 [PRE_ALIGN_MM](../CODE8_FINAL/App/control_config.h)，下载后再看试跑里两次 `MM` 的差。[第 43 趟](../data/run43.txt) 就是 `578 − 518 = 60 mm`。
 
-为什么要查两遍？90 mm 和 60 mm 的版本可能带着同一组版本标记。看回显能认出固件系列，看试跑能知道车实际走了多远。
+为什么要查两遍？我们保留的 90 mm 和 60 mm 两版固件，输入 `!q` 得到的版本标记完全相同。看回显能认出固件系列，看试跑能知道车实际走了多远。
 
 ### 冷上电、按 RESET，结果有什么不同
 

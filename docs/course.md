@@ -1,6 +1,6 @@
 # 一圈怎么拆，抽签后怎么选路
 
-[首页](../README.md) · [赛道与规划](course.md) · [控制与接线](control.md) · [试车复盘](debugging.md) · [电脑实验](reproduce.md) · [编译与上车](build-and-flash.md)
+[首页](../README.md) · [新手入门](quickstart.md) · [赛道与规划](course.md) · [控制与接线](control.md) · [试车复盘](debugging.md) · [电脑实验](reproduce.md) · [编译与上车](build-and-flash.md)
 
 ## 先过终点，为什么还可能输
 
