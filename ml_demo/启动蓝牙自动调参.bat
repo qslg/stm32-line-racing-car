@@ -19,7 +19,9 @@ if not exist "bt_auto_tuner.py" (
     echo Extract the entire repository first. Keep this launcher in ml_demo.
     goto fail
 )
-"%PY%" %OPT% -X utf8 -c "import numpy, matplotlib.pyplot, serial.tools.list_ports" || (
+set "CHECK=import numpy, matplotlib.pyplot"
+if "%~1"=="" set "CHECK=%CHECK%, serial.tools.list_ports"
+"%PY%" %OPT% -X utf8 -c "%CHECK%" || (
     echo Check the dependencies. From the ml_demo directory run:
     echo "%PY%" %OPT% -m pip install -r ..\requirements.txt
     goto fail

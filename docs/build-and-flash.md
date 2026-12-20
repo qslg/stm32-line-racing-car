@@ -50,7 +50,7 @@ python -X utf8 CODE8_FINAL/tests/check_speed_hex.py
 ### 在 Windows 上打开蓝牙控制台
 
 1. 在 GitHub 点 **Code → Download ZIP**，把整个压缩包解开。打开能看到 `requirements.txt` 的那一层，在地址栏输入 `powershell`，按回车。
-2. 第一次用，运行下面两行。第一行给项目建一个独立的 Python 环境，第二行把三个依赖装到里面。
+2. 先用 `python --version` 确认能看到 Python 3 的版本号（我们用的是 3.13）。如果电脑只有 `py`，把下面第一行开头的 `python` 换成 `py -3`。第一次用，运行下面两行。第一行给项目建一个独立的 Python 环境，第二行把三个依赖装到里面。
 
    ```powershell
    python -m venv .venv
@@ -61,7 +61,7 @@ python -X utf8 CODE8_FINAL/tests/check_speed_hex.py
 
 启动器优先用仓库里的 `.venv`，找不到时依次试 `python` 和 `py -3`。它只打开控制台，烧录固件用的是第 1 节的 `build.bat`。窗口提示没检测到串口时，先看 Windows 里有没有配对出 COM 口。
 
-**暂时没有车？** 在刚才的 PowerShell 里运行 `.\ml_demo\启动蓝牙自动调参.bat --demo`，看电脑模拟 15 趟调参。想直接运行源码，可以用 `.\.venv\Scripts\python.exe -X utf8 ml_demo/bt_auto_tuner.py`。
+**暂时没有车？** 在刚才的 PowerShell 里运行 `.\ml_demo\启动蓝牙自动调参.bat --demo`，看电脑模拟 15 趟调参。离线演示只用 NumPy 和 Matplotlib，连实车才用 pyserial。想直接运行源码，可以用 `.\.venv\Scripts\python.exe -X utf8 ml_demo/bt_auto_tuner.py`。
 
 [控制台](../ml_demo/bt_auto_tuner.py) 有 5 个模式。第一次建议从 3 开始，车放在九宫格入口前，先练怎么认路口。
 

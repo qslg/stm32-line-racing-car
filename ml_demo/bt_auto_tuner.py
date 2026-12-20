@@ -1002,7 +1002,7 @@ HEX_REFERENCE = {
 }
 
 
-# 12/18 五份 finish_line 的参数。A 两趟相同，B 选题时分别复现，不覆盖模式 4。
+# 后期五份 finish_line 的参数。A 两趟相同，B 选题时分别复现，不覆盖模式 4。
 FINISH_B = {
     "138": dict(kp=232, kd=42, knl=56, kgz=11, base=371),
     "248": dict(kp=240, kd=33, knl=66, kgz=6, base=360),
@@ -1047,14 +1047,14 @@ def hex_session(car, mirror, *, finish=False):
         return
     if finish:
         tag = "speed1218_B" if mirror else "speed1218_A"
-        print(f"\n【12/18 完赛参数 {track}】从起点出发，按题号加载参数。")
+        print(f"\n【完赛参数 {track}】从起点出发，按题号加载参数。")
         if speed_board:
             print(f"调试从 OFF 开始，RESET 已存档位为 {cfg.get('RST_FAST', '?')}。")
             print("off 原速 | end 只提末段 | fast 再加入格前直道。换档后重新试跑再保存。")
         else:
             print("当前为旧固件，只可复测原速。提速需先烧录 SPD=1218。")
     else:
-        print(f"\n【全程复测 {track}】从起点出发，保持 12/17 参考参数 {params}")
+        print(f"\n【全程复测 {track}】从起点出发，保持 早期参考参数 {params}")
     print("不训练，不自动写入。先选题，再单独回车。换道请退出后重新选 A 或 B。")
     selected = tested = None
     trial = 0
@@ -1097,7 +1097,7 @@ def hex_session(car, mirror, *, finish=False):
                 print(f"本题试跑参数 {params}")
                 if not measured:
                     source = "B138" if mirror else "A138/349"
-                    print(f"12/18 暂无本组合的完赛记录，沿用 {source} 参数，请先用 off 验证。")
+                    print(f"暂无本组合的完赛记录，沿用 {source} 参数，请先用 off 验证。")
             continue
         if act not in ("", "a") or not selected:
             print("未发车。请先输入有效题号。")
@@ -1151,8 +1151,19 @@ def hex_session(car, mirror, *, finish=False):
         print(f"[{reason}] {detail}\n日志 {path}")
 
 
+def open_car(port_name):
+    try:
+        return BluetoothCarClient(port_name, baud=9600)
+    except OSError as exc:
+        raise SystemExit(
+            f"无法打开或初始化串口 {port_name}。请确认 HC-05 已通电并配对，"
+            "核对 COM 口，关闭占用串口的其他窗口后重试。"
+            f"\n系统提示：{exc}"
+        ) from None
+
+
 def grid_console(port_name, mirror, *, full_replay=False, finish=False):
-    car = BluetoothCarClient(port_name, baud=9600)
+    car = open_car(port_name)
     try:
         if full_replay:
             hex_session(car, mirror, finish=finish)
@@ -1190,7 +1201,7 @@ def run_live_mode():
         print("输入无效，已退出。")
         return
 
-    mode_in = input("\n请选择模式：\n  [1] 固定车速，调 4 个转向参数\n  [2] 5 参数全自动调优（含基础车速 PWM）\n  [3] 九宫格单测（入口前起跑，出口自动停）\n  [4] 12/17 固定参数全程复测（从起点出发，不训练）\n  [5] 12/18 完赛参数，原速 / 末段 / 两段提速（不训练）\n请输入 1 至 5（默认 1） > ").strip()
+    mode_in = input("\n请选择模式：\n  [1] 固定车速，调 4 个转向参数\n  [2] 5 参数全自动调优（含基础车速 PWM）\n  [3] 九宫格单测（入口前起跑，出口自动停）\n  [4] 早期固定参数全程复测（从起点出发，不训练）\n  [5] 完赛参数，原速 / 末段 / 两段提速（不训练）\n请输入 1 至 5（默认 1） > ").strip()
     if mode_in.lower() in ("grid", "grid_a", "grid_b"):
         return grid_console(port_name, mode_in.lower() == "grid_b")
     if mode_in in ("3", "4", "5"):
@@ -1215,7 +1226,7 @@ def run_live_mode():
     # 场景隔离防污染：不同场地/模式分开存档，并自动同步小车模式与左右镜像！
     scene_raw = input(
         "\n请输入当前测试场景标签（防数据干扰，并自动同步小车模式）：\n"
-        "  - 宿舍测试请输 dorm （自动切为纯循线 FREE_FOLLOW + A_NORMAL）\n"
+        "  - 室内单独循线测试请输 dorm （自动切为纯循线 FREE_FOLLOW + A_NORMAL）\n"
         "  - 决赛 A 道直接按回车（默认 final，自动切为 FINAL_RACE + A_NORMAL）\n"
         "  - 决赛 B 镜像道请输 final_B （自动切为 FINAL_RACE + 左右镜像 B_MIRROR）\n"
         "  - 九宫格单测输入 grid（左道）或 grid_B（右道），免 ML 评分\n"
@@ -1245,7 +1256,7 @@ def run_live_mode():
         print(f"\n将为场景 [{scene_tag}] 新建独立存档：{os.path.basename(history_path)}（不会混入其他场地数据）")
 
     print(f"\n正在连接 {port_name} (9600 波特率)...")
-    car = BluetoothCarClient(port_name, baud=9600)
+    car = open_car(port_name)
     print("蓝牙连接成功！提示：发车前请确保小车白线居中压在中间 4 路探头上。")
     if car.sync_scene_config(scene_tag) is False:
         car.close()
