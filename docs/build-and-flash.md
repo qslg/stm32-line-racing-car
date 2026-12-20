@@ -47,12 +47,21 @@ python -X utf8 CODE8_FINAL/tests/check_speed_hex.py
 
 **第一趟跑完，打开最新的日志看看。** 先看 `# Scene` 确认场景和趟次，再看 `# Params` 核对参数，`StopReason` 告诉你车为什么停。程序会发 `!R` 向主控取全程汇总，收到后写成 `#SUM`。想看看具体怎么存，搜脚本里的 `save_trial_log`。拍视频时顺手报一下车道、格号和第几趟，回来就容易和日志对上。
 
-在 Windows 上配对 HC-05，找到对应的 COM 口。调试工具使用 9600 8N1。没装过依赖的话，先运行第一条。
+### 在 Windows 上打开蓝牙控制台
 
-```powershell
-python -m pip install -r requirements.txt
-python -X utf8 ml_demo/bt_auto_tuner.py
-```
+1. 在 GitHub 点 **Code → Download ZIP**，把整个压缩包解开。打开能看到 `requirements.txt` 的那一层，在地址栏输入 `powershell`，按回车。
+2. 第一次用，运行下面两行。第一行给项目建一个独立的 Python 环境，第二行把三个依赖装到里面。
+
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
+3. 配对 HC-05，记下设备管理器里的蓝牙串口号。架空车轮，冷上电进入调试模式。双击 `ml_demo` 里的 [启动蓝牙自动调参.bat](../ml_demo/启动蓝牙自动调参.bat)，输入串口序号或口名，再选模式。控制台用 9600 8N1 通信。以后直接从这一步开始。
+
+启动器优先用仓库里的 `.venv`，找不到时依次试 `python` 和 `py -3`。它只打开控制台，烧录固件用的是第 1 节的 `build.bat`。窗口提示没检测到串口时，先看 Windows 里有没有配对出 COM 口。
+
+**暂时没有车？** 在刚才的 PowerShell 里运行 `.\ml_demo\启动蓝牙自动调参.bat --demo`，看电脑模拟 15 趟调参。想直接运行源码，可以用 `.\.venv\Scripts\python.exe -X utf8 ml_demo/bt_auto_tuner.py`。
 
 [控制台](../ml_demo/bt_auto_tuner.py) 有 5 个模式。第一次建议从 3 开始，车放在九宫格入口前，先练怎么认路口。
 
@@ -100,6 +109,6 @@ python -X utf8 ml_demo/bt_auto_tuner.py
 - `App`、`Startup`、`CMSIS` 沿用参赛工程。整理时调整了构建路径、工具和样本，增加只读规划与离线统计。仓库提供源码，烧录文件由本地编译生成。
 - Windows、Python 3.13、GCC 15.2 环境中，6 组 C 测试、29 项 Python 测试通过，3 份历史信号完成分段回放。[电脑实验](reproduce.md)可以复跑这些检查。
 - 留存参赛 HEX 的校验和、向量和版本标记检查通过。本次环境中的 ARMCC 5.06 启动时报系统 DLL 重定位错误，未重新生成 HEX、烧录或实车复测。
-- 团队代码尚未指定开源许可。Arm CMSIS 和 ST 的设备头文件、系统文件、启动文件保留原版权声明。标注 Apache-2.0 的文件附[协议文本](../licenses/Apache-2.0.txt)。公开分发前需分别核实第三方授权与团队同意范围。
+- 团队代码尚未指定开源许可。Arm CMSIS 和 ST 的设备头文件、系统文件、启动文件保留原版权声明。标注 Apache-2.0 的文件附[协议文本](../licenses/Apache-2.0.txt)。如需复用或再分发，请分别核对各部分授权。
 
 </details>

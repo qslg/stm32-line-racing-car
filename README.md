@@ -56,7 +56,9 @@
 python -X utf8 tools/review.py
 ```
 
-接下来可以[生成自己的九宫格路线](docs/reproduce.md)，也可以直接打开 [固件源码](CODE8_FINAL/App)、[电脑端测试](CODE8_FINAL/tests) 和 [蓝牙调参工具](ml_demo/bt_auto_tuner.py)。
+接下来可以[生成自己的九宫格路线](docs/reproduce.md)，也可以直接打开 [固件源码](CODE8_FINAL/App)、[电脑端测试](CODE8_FINAL/tests) 和 [蓝牙调参源码](ml_demo/bt_auto_tuner.py)。
+
+**想打开试车时那个黑窗口？** 在 Windows 上下载并解压整个仓库，按[蓝牙指南第 3 节](docs/build-and-flash.md)装好依赖，双击 `ml_demo` 里的 [启动蓝牙自动调参.bat](ml_demo/启动蓝牙自动调参.bat)。先选串口，再选模式。
 
 ## 我们和两个 AI 怎么一起做这台车
 
